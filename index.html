@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TTO 台全油封工業 - 全球密封件領導品牌 | Redesign Concept</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Noto Sans TC -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        tto: {
+                            red: '#D7000F', // TTO 品牌紅
+                            dark: '#1a1a1a',
+                            gray: '#f4f4f4',
+                            slate: '#2c3e50'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans TC"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* 平滑滾動 */
+        html { scroll-behavior: smooth; }
+        
+        /* 自定義樣式 */
+        .text-shadow { text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+        .hero-bg {
+            /* 位置 1：首頁大背景 (請替換下方的 factory.jpg) */
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://duk.tw/8DqCZm.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+        .hover-card { transition: all 0.3s ease; }
+        .hover-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+    </style>
+</head>
+<body class="font-sans text-gray-700 antialiased">
+
+    <!-- 頂部資訊欄 -->
+    <div class="bg-tto-dark text-gray-300 text-sm py-2">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="hidden md:flex space-x-6">
+                <span><i class="fas fa-phone-alt mr-2 text-tto-red"></i>+886-4-7696111</span>
+                <span><i class="fas fa-envelope mr-2 text-tto-red"></i>sales@tto.com.tw</span>
+            </div>
+            <div class="flex space-x-4 items-center w-full md:w-auto justify-end">
+                <a href="#" class="hover:text-white transition">關於台全</a>
+                <a href="#" class="hover:text-white transition">新聞中心</a>
+                <a href="#" class="hover:text-white transition">下載中心</a>
+                <span class="text-gray-600">|</span>
+                <a href="#" class="text-white font-bold">CN</a>
+                <a href="#" class="hover:text-white">EN</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 導覽列 -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <!-- Logo 區域 -->
+                <div class="flex items-center">
+                    <div class="text-4xl font-black text-tto-red tracking-tighter mr-2">TTO</div>
+                    <div class="hidden lg:block border-l border-gray-300 pl-3">
+                        <p class="text-xs font-bold text-gray-800 tracking-wide">台全油封工業股份有限公司</p>
+                        <p class="text-[10px] text-gray-500 tracking-widest uppercase">Global Sealing Solutions</p>
+                    </div>
+                </div>
+
+                <!-- 電腦版選單 -->
+                <div class="hidden lg:flex items-center space-x-8 font-medium text-gray-700">
+                    <a href="#" class="text-tto-red font-bold">首頁</a>
+                    <div class="group relative cursor-pointer py-4">
+                        <span class="hover:text-tto-red transition">產品中心 <i class="fas fa-chevron-down text-xs ml-1"></i></span>
+                        <div class="absolute top-full left-0 w-48 bg-white shadow-lg rounded-b-lg border-t-2 border-tto-red hidden group-hover:block p-2 animate-fade-in">
+                            <a href="#" class="block px-4 py-2 hover:bg-gray-50 hover:text-tto-red text-sm">車輛油封</a>
+                            <a href="#" class="block px-4 py-2 hover:bg-gray-50 hover:text-tto-red text-sm">工業油封</a>
+                            <a href="#" class="block px-4 py-2 hover:bg-gray-50 hover:text-tto-red text-sm">農建礦油封</a>
+                        </div>
+                    </div>
+                    <a href="#tech" class="hover:text-tto-red transition">材料技術</a>
+                    <a href="#industries" class="hover:text-tto-red transition">行業應用</a>
+                    <a href="#factory" class="hover:text-tto-red transition">製造實力</a>
+                    <a href="#contact" class="px-5 py-2 bg-tto-red text-white rounded hover:bg-red-700 transition shadow-md">聯繫我們</a>
+                </div>
+
+                <!-- 手機版選單按鈕 -->
+                <button class="lg:hidden text-2xl text-gray-700" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t p-4">
+            <a href="#" class="block py-2 text-tto-red font-bold">首頁</a>
+            <a href="#" class="block py-2 text-gray-700">產品中心</a>
+            <a href="#" class="block py-2 text-gray-700">材料技術</a>
+            <a href="#" class="block py-2 text-gray-700">行業應用</a>
+            <a href="#" class="block py-2 text-gray-700">製造實力</a>
+            <a href="#" class="block py-2 mt-2 text-center bg-tto-red text-white rounded">聯繫我們</a>
+        </div>
+    </nav>
+
+    <!-- 首頁視覺區 (Hero Section) -->
+    <header class="relative h-[600px] flex items-center hero-bg">
+        <div class="container mx-auto px-6 relative z-10 text-white">
+            <div class="max-w-3xl">
+                <span class="bg-tto-red px-3 py-1 text-xs font-bold uppercase tracking-widest mb-4 inline-block">ISO / IATF 16949 Certified</span>
+                <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">
+                    全球信賴的<br>密封解決方案專家
+                </h1>
+                <p class="text-lg md:text-xl mb-8 text-gray-200 font-light">
+                    專注於高性能油封研發與製造，利用獨家低摩擦複合材料技術，<br class="hidden md:block">為汽車、工業與農機領域提供卓越的密封性能與耐用性。
+                </p>
+                <div class="flex flex-col md:flex-row space-y-4 md:space-y-0 md:space-x-4">
+                    <a href="#products" class="px-8 py-3 bg-tto-red hover:bg-red-700 text-white font-bold rounded shadow-lg text-center transition">
+                        查看產品系列
+                    </a>
+                    <a href="#contact" class="px-8 py-3 bg-transparent border-2 border-white hover:bg-white hover:text-tto-red text-white font-bold rounded text-center transition">
+                        獲取樣品 / 報價
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 產品與技術 -->
+    <section id="products" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">全面密封技術與產品</h2>
+                <div class="w-16 h-1 bg-tto-red mx-auto"></div>
+                <p class="mt-4 text-gray-600 max-w-2xl mx-auto">TTO 提供多種密封解決方案，涵蓋從標準件到針對極端環境的客製化開發。</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- 項目 1 -->
+                <div class="bg-white p-8 rounded-lg shadow-sm border border-gray-100 hover-card group cursor-pointer">
+                    <div class="h-16 w-16 bg-red-50 rounded-full flex items-center justify-center mb-6 group-hover:bg-tto-red transition">
+                        <i class="fas fa-car text-2xl text-tto-red group-hover:text-white transition"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-800">車輛油封</h3>
+                    <p class="text-gray-500 text-sm mb-4">引擎、變速箱、輪軸及避震器專用密封件，符合 OEM 標準。</p>
+                    <a href="#" class="text-tto-red font-bold text-sm hover:underline">了解更多 &rarr;</a>
+                </div>
+
+                <!-- 項目 2 -->
+                <div class="bg-white p-8 rounded-lg shadow-sm border border-gray-100 hover-card group cursor-pointer">
+                    <div class="h-16 w-16 bg-red-50 rounded-full flex items-center justify-center mb-6 group-hover:bg-tto-red transition">
+                        <i class="fas fa-cogs text-2xl text-tto-red group-hover:text-white transition"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-800">工業油封</h3>
+                    <p class="text-gray-500 text-sm mb-4">適用於馬達、泵浦、減速機的高耐磨、耐高溫密封解決方案。</p>
+                    <a href="#" class="text-tto-red font-bold text-sm hover:underline">了解更多 &rarr;</a>
+                </div>
+
+                <!-- 項目 3 -->
+                <div class="bg-white p-8 rounded-lg shadow-sm border border-gray-100 hover-card group cursor-pointer">
+                    <div class="h-16 w-16 bg-red-50 rounded-full flex items-center justify-center mb-6 group-hover:bg-tto-red transition">
+                        <i class="fas fa-tractor text-2xl text-tto-red group-hover:text-white transition"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-800">農建礦油封</h3>
+                    <p class="text-gray-500 text-sm mb-4">針對泥水、沙塵等惡劣工況設計的特殊結構密封件。</p>
+                    <a href="#" class="text-tto-red font-bold text-sm hover:underline">了解更多 &rarr;</a>
+                </div>
+
+                <!-- 項目 4 -->
+                <div class="bg-white p-8 rounded-lg shadow-sm border border-gray-100 hover-card group cursor-pointer border-t-4 border-t-tto-red">
+                    <div class="h-16 w-16 bg-red-50 rounded-full flex items-center justify-center mb-6 group-hover:bg-tto-red transition">
+                        <i class="fas fa-atom text-2xl text-tto-red group-hover:text-white transition"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-800">低摩擦材料技術</h3>
+                    <p class="text-gray-500 text-sm mb-4">降低動態熱能與磨損，提升能源效率與產品壽命的獨家配方。</p>
+                    <a href="#" class="text-tto-red font-bold text-sm hover:underline">查看技術數據 &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 製造能力區塊 (Manufacturing) -->
+    <section id="factory" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <!-- 這裡可以放您的廠房照片 -->
+                <div class="w-full lg:w-1/2 grid grid-cols-2 gap-4">
+                    <!-- 位置 2：製造能力左側大圖 -->
+                    <img src="factory.jpg" alt="TTO 廠房實景" class="rounded-lg shadow-lg w-full h-64 object-cover transform translate-y-8">
+                    <!-- 位置 3：製造能力右側細節圖 -->
+                    <img src="https://images.unsplash.com/photo-1580982327559-c1202864eb05?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="研發實驗室" class="rounded-lg shadow-lg w-full h-64 object-cover">
+                </div>
+                
+                <div class="w-full lg:w-1/2">
+                    <span class="text-tto-red font-bold uppercase tracking-widest text-sm mb-2 block">Our Capabilities</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">40年+ 專注品質，<br>打造世界級密封件製造基地</h2>
+                    <p class="text-gray-600 mb-8 leading-relaxed">
+                        TTO 擁有完整的垂直整合生產能力，從模具設計、膠料配方研發、金屬殼體處理到硫化成型，所有工序皆在廠內嚴格控管。我們引入自動化檢測設備與 SPC 統計製程控制，確保每一顆油封的尺寸一致性與性能穩定性。
+                    </p>
+                    
+                    <div class="grid grid-cols-2 md:grid-cols-3 gap-6 mb-8">
+                        <div>
+                            <div class="text-3xl font-bold text-tto-red mb-1">1961</div>
+                            <div class="text-sm text-gray-500">成立年份</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold text-tto-red mb-1">100%</div>
+                            <div class="text-sm text-gray-500">台灣製造</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold text-tto-red mb-1">IATF</div>
+                            <div class="text-sm text-gray-500">16949 認證</div>
+                        </div>
+                    </div>
+
+                    <a href="#" class="inline-block px-6 py-3 border border-gray-300 text-gray-700 font-bold rounded hover:bg-gray-800 hover:text-white transition">
+                        參觀我們的工廠
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 行業應用 -->
+    <section id="industries" class="py-20 bg-tto-slate text-white">
+        <div class="container mx-auto px-6">
+            <div class="flex justify-between items-end mb-12">
+                <div>
+                    <h2 class="text-3xl font-bold mb-2">行業應用解決方案</h2>
+                    <p class="text-gray-400">我們是您在挑戰性行業領域的技術合作夥伴</p>
+                </div>
+                <a href="#" class="hidden md:block text-tto-red font-bold hover:text-white transition">查看所有行業 &rarr;</a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="relative group h-80 rounded-lg overflow-hidden cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" class="absolute w-full h-full object-cover transition duration-500 group-hover:scale-110 opacity-70 group-hover:opacity-100" alt="Auto">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-90"></div>
+                    <div class="absolute bottom-0 left-0 p-6">
+                        <h3 class="text-2xl font-bold mb-2">汽車產業</h3>
+                        <p class="text-gray-300 text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300 translate-y-4 group-hover:translate-y-0">
+                            引擎、傳動系統的高性能密封方案，滿足現代電動車低阻抗需求。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="relative group h-80 rounded-lg overflow-hidden cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" class="absolute w-full h-full object-cover transition duration-500 group-hover:scale-110 opacity-70 group-hover:opacity-100" alt="Industrial">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-90"></div>
+                    <div class="absolute bottom-0 left-0 p-6">
+                        <h3 class="text-2xl font-bold mb-2">一般工業</h3>
+                        <p class="text-gray-300 text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300 translate-y-4 group-hover:translate-y-0">
+                            針對馬達、減速機、洗滌設備提供長壽命、耐化學性的解決方案。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="relative group h-80 rounded-lg overflow-hidden cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1595844853738-4e8c1562b8a7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" class="absolute w-full h-full object-cover transition duration-500 group-hover:scale-110 opacity-70 group-hover:opacity-100" alt="Agriculture">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-90"></div>
+                    <div class="absolute bottom-0 left-0 p-6">
+                        <h3 class="text-2xl font-bold mb-2">農業與建築機械</h3>
+                        <p class="text-gray-300 text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300 translate-y-4 group-hover:translate-y-0">
+                            卡帶式油封 (Cassette Seals) 設計，有效抵禦泥濘與極端污染環境。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 頁尾 -->
+    <footer id="contact" class="bg-tto-dark text-white py-16">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="text-3xl font-black text-white tracking-tighter mb-4">TTO</div>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                        台全油封工業股份有限公司<br>
+                        彰化縣福興鄉萬豐村福工路2之1號
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4 border-l-4 border-tto-red pl-3">產品服務</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">車輛油封</a></li>
+                        <li><a href="#" class="hover:text-white transition">工業油封</a></li>
+                        <li><a href="#" class="hover:text-white transition">型錄下載</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4 border-l-4 border-tto-red pl-3">技術支援</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">低摩擦技術</a></li>
+                        <li><a href="#" class="hover:text-white transition">材料規格表</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4 border-l-4 border-tto-red pl-3">聯繫資訊</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li><i class="fas fa-phone-alt mr-2"></i> +886-4-7696111</li>
+                        <li><i class="fas fa-envelope mr-2"></i> sales@tto.com.tw</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-xs text-gray-500">
+                <p>&copy; 2024 Tai Tsuang Oil Seal Industry Co., Ltd. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
